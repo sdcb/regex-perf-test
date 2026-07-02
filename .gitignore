@@ -1,0 +1,11 @@
+build/
+data/
+results/
+*.exe
+*.obj
+*.dll
+*.pdb
+*.ilk
+*.binlog
+bin/
+obj/
